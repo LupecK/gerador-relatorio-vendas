@@ -1,0 +1,51 @@
+data,produto,categoria,quantidade,preco_unitario,vendedor
+2026-01-03,Teclado Mecânico,Periféricos,1,450.00,Ana Lima
+2026-01-05,Mouse Gamer,Periféricos,2,180.00,Bruno Carvalho
+2026-01-08,SSD 480GB,Componentes,2,320.00,Ana Lima
+2026-01-10,Cabo HDMI 2m,Acessórios,5,45.00,Carla Souza
+2026-01-12,Monitor Full HD 24pol,Periféricos,1,1200.00,Diego Martins
+2026-01-15,Memória RAM 16GB,Componentes,3,280.00,Bruno Carvalho
+2026-01-19,Mousepad XL,Acessórios,4,120.00,Ana Lima
+2026-01-22,Headset USB,Periféricos,2,350.00,Carla Souza
+2026-01-25,Fonte 650W,Componentes,1,380.00,Diego Martins
+2026-01-28,Hub USB 4 Portas,Acessórios,3,85.00,Bruno Carvalho
+2026-02-02,Placa de Vídeo RX 6600,Componentes,1,2200.00,Ana Lima
+2026-02-05,Processador Ryzen 5,Componentes,1,1400.00,Carla Souza
+2026-02-08,Teclado Mecânico,Periféricos,2,450.00,Bruno Carvalho
+2026-02-11,Pasta Térmica,Acessórios,6,25.00,Diego Martins
+2026-02-14,Webcam HD,Periféricos,1,280.00,Ana Lima
+2026-02-17,SSD 480GB,Componentes,1,320.00,Carla Souza
+2026-02-20,Suporte para Notebook,Acessórios,2,95.00,Bruno Carvalho
+2026-02-24,Monitor Full HD 24pol,Periféricos,1,1200.00,Ana Lima
+2026-02-27,Memória RAM 16GB,Componentes,2,280.00,Diego Martins
+2026-03-02,Placa de Vídeo RX 6600,Componentes,2,2200.00,Ana Lima
+2026-03-04,Processador Ryzen 5,Componentes,1,1400.00,Bruno Carvalho
+2026-03-07,Mouse Gamer,Periféricos,3,180.00,Carla Souza
+2026-03-10,SSD 480GB,Componentes,3,320.00,Ana Lima
+2026-03-12,Cabo HDMI 2m,Acessórios,8,45.00,Diego Martins
+2026-03-15,Monitor Full HD 24pol,Periféricos,2,1200.00,Carla Souza
+2026-03-17,Teclado Mecânico,Periféricos,1,450.00,Bruno Carvalho
+2026-03-19,Headset USB,Periféricos,3,350.00,Ana Lima
+2026-03-21,Memória RAM 16GB,Componentes,4,280.00,Diego Martins
+2026-03-24,Hub USB 4 Portas,Acessórios,5,85.00,Bruno Carvalho
+2026-03-26,Webcam HD,Periféricos,2,280.00,Carla Souza
+2026-03-29,Fonte 650W,Componentes,2,380.00,Ana Lima
+2026-04-01,Processador Ryzen 5,Componentes,1,1400.00,Carla Souza
+2026-04-04,Mouse Gamer,Periféricos,2,180.00,Diego Martins
+2026-04-07,Placa de Vídeo RX 6600,Componentes,1,2200.00,Bruno Carvalho
+2026-04-09,Pasta Térmica,Acessórios,4,25.00,Ana Lima
+2026-04-12,Mousepad XL,Acessórios,3,120.00,Carla Souza
+2026-04-15,SSD 480GB,Componentes,2,320.00,Diego Martins
+2026-04-17,Teclado Mecânico,Periféricos,1,450.00,Ana Lima
+2026-04-20,Headset USB,Periféricos,1,350.00,Bruno Carvalho
+2026-04-22,Monitor Full HD 24pol,Periféricos,1,1200.00,Carla Souza
+2026-04-25,Memória RAM 16GB,Componentes,2,280.00,Ana Lima
+2026-04-28,Hub USB 4 Portas,Acessórios,4,85.00,Diego Martins
+2026-05-02,Placa de Vídeo RX 6600,Componentes,1,2200.00,Ana Lima
+2026-05-06,Webcam HD,Periféricos,2,280.00,Bruno Carvalho
+2026-05-09,Cabo HDMI 2m,Acessórios,6,45.00,Carla Souza
+2026-05-13,Teclado Mecânico,Periféricos,2,450.00,Diego Martins
+2026-05-16,SSD 480GB,Componentes,1,320.00,Ana Lima
+2026-05-20,Suporte para Notebook,Acessórios,3,95.00,Bruno Carvalho
+2026-05-23,Processador Ryzen 5,Componentes,1,1400.00,Carla Souza
+2026-05-27,Mouse Gamer,Periféricos,3,180.00,Ana Lima
